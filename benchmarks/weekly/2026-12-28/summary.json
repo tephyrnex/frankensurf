@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-28",
+  "where": "GitHub Actions (data-centre address)",
+  "version": "0.52.0",
+  "set": "held-out set 7 (150 sites picked blind on 10 October 2026)",
+  "sites": 150,
+  "arms": {
+    "local": {
+      "label": "Headless Chromium",
+      "sites": 150,
+      "read": 54,
+      "rate": 0.36,
+      "median_s": 2.3,
+      "p90_s": 4.8,
+      "cost_usd": 0.0
+    },
+    "scrapling": {
+      "label": "Scrapling",
+      "sites": 150,
+      "read": 85,
+      "rate": 0.5667,
+      "median_s": 6.2,
+      "p90_s": 11.6,
+      "cost_usd": 0.0
+    },
+    "http": {
+      "label": "Plain HTTP",
+      "sites": 150,
+      "read": 62,
+      "rate": 0.4133,
+      "median_s": 0.6,
+      "p90_s": 1.8,
+      "cost_usd": 0.0
+    },
+    "jina_reader": {
+      "label": "Jina Reader",
+      "sites": 150,
+      "read": 83,
+      "rate": 0.5533,
+      "median_s": 4.2,
+      "p90_s": 13.3,
+      "cost_usd": 0.0
+    },
+    "camoufox": {
+      "label": "Camoufox",
+      "sites": 150,
+      "read": 89,
+      "rate": 0.5933,
+      "median_s": 10.5,
+      "p90_s": 16.4,
+      "cost_usd": 0.0
+    },
+    "stitched_free": {
+      "label": "Frankensurf, free tools only",
+      "sites": 150,
+      "read": 116,
+      "rate": 0.7733,
+      "median_s": 4.9,
+      "p90_s": 19.4,
+      "cost_usd": 0.0
+    },
+    "patchright": {
+      "label": "Patchright",
+      "sites": 150,
+      "read": 55,
+      "rate": 0.3667,
+      "median_s": 3.2,
+      "p90_s": 5.5,
+      "cost_usd": 0.0
+    }
+  }
+}

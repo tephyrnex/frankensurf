@@ -40,5 +40,19 @@
    "patchright": 0.4067,
    "stitched_free": 0.7933
   }
+ },
+ {
+  "date": "2026-12-28",
+  "version": "0.52.0",
+  "sites": 150,
+  "rates": {
+   "local": 0.36,
+   "scrapling": 0.5667,
+   "http": 0.4133,
+   "jina_reader": 0.5533,
+   "camoufox": 0.5933,
+   "stitched_free": 0.7733,
+   "patchright": 0.3667
+  }
  }
 ]
